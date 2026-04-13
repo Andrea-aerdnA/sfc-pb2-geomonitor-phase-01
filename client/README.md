@@ -33,16 +33,14 @@ The failing tests describe features you need to build.
 
 ```
 client/
-├── src/
-│   ├── usgs_client.py    ← HTTP communication with USGS (implemented)
-│   ├── earthquake.py      ← Parsing, filtering, sorting (you implement these)
-│   └── display.py         ← Terminal display formatting (you implement these)
+├── usgs_client.py    ← HTTP communication with USGS (implemented)
+├── earthquake.py      ← Parsing, filtering, sorting (you implement these)
+├── display.py         ← Terminal display formatting (you implement these)
+├── main.py            ← Entry point (you'll extend this)
 ├── tests/
 │   ├── test_usgs_client.py   ← Passing tests (read these as examples)
 │   ├── test_earthquake.py     ← Failing tests (implement features to make them pass)
 │   ├── test_display.py        ← Empty (you write tests here)
 │   └── test_main.py           ← Failing tests for error handling
-├── main.py                ← Entry point (you'll extend this)
-├── pyproject.toml         ← Pytest configuration
 └── requirements.txt
 ```
